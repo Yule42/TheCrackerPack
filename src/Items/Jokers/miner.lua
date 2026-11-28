@@ -5,7 +5,7 @@ SMODS.Joker{ -- Miner
         }
     },
     pos = {
-        x = 7,
+        x = 6,
         y = 5
     },
     attributes = { },

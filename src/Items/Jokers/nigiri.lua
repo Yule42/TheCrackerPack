@@ -8,7 +8,7 @@ SMODS.Joker{ -- Nigiri
         }
     },
     pos = {
-        x = 6,
+        x = 5,
         y = 5
     },
     pools = {

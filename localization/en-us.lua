@@ -444,10 +444,10 @@ return {
             j_cracker_chocolatecoin = {
                 name = 'Chocolate Coin',
                 text = {
-                    'Earn {C:money}$#1#{} at',
-                    'end of round',
-                    'for the next',
-                    '{C:attention}#2#{} rounds'
+                    'The {C:attention}#2#th{} {C:inactive}[#1#]{}',
+                    'scoring card played',
+                    'gains a {C:money}Gold Seal',
+                    '{C:inactive}(#3# left)'
                 }
             },
             j_cracker_grahamcracker = {
@@ -1508,7 +1508,8 @@ return {
             k_cracker_food='Food',
             k_cracker_plus_tag="+1 Tag",
             k_cracker_card_pack_yellow='Card Pack (Yellow Deck)',
-            k_cracker_enhanced_ex='Enhanced!'
+            k_cracker_enhanced_ex='Enhanced!',
+            k_cracker_sealed='Sealed!'
         },
         v_dictionary = {
             a_cracker_hands_minus="-#1# Hands",

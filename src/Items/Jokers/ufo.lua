@@ -12,6 +12,7 @@ SMODS.Joker{ --U.F.O.
         y = 4
     },
     order = 29,
+    attributes = { 'mult', 'scaling', 'hand_level', 'hands' },
     cost = 6,
     rarity = 2,
     blueprint_compat = true,
