@@ -1,3 +1,10 @@
+## v0.1.1.4
+### Changes
+#### Jokers
+- Chocolate Coin has now been entirely reworked: Every 10th scoring card gains a Gold Seal, up to 2 times before the card is destroyed. Previously gave $3 at end of round for 5 rounds.
+### Fixes
+- Fixed Nigiri and Miner not having the correct sprites.
+
 ## v0.1.1.3
 ### Additions
 #### Jokers

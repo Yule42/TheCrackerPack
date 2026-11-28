@@ -39,21 +39,22 @@ JokerDisplay.Definitions.j_cracker_charcuterie_board = {
 }
 JokerDisplay.Definitions.j_cracker_chocolatecoin = {
     text = {
-        { text = "+$" },
-        { ref_table = "card.ability.extra", ref_value = "money" },
-    },
-    text_config = { colour = G.C.GOLD },
-    reminder_text = {
-        { ref_table = "card.joker_display_values", ref_value = "localized_text" },
         { text = "(" },
-        { ref_table = "card.ability.extra", ref_value = "rounds" },
+        { ref_table = "card.ability.extra",          ref_value = "cards_left" },
         { text = "/" },
-        { ref_table = "card.joker_display_values", ref_value = "start_count" },
+        { ref_table = "card.ability.extra",          ref_value = "cards" },
         { text = ")" },
     },
+    reminder_text = {
+        { text = "(" },
+        { ref_table = "card.ability.extra",          ref_value = "uses" },
+        { text = "/" },
+        { ref_table = "card.joker_display_values",   ref_value = "start_count" },
+        { text = ")" },
+    },
+    text_config = { scale = 0.35, colour = G.C.UI.TEXT_INACTIVE },
     calc_function = function(card)
-        card.joker_display_values.localized_text = "(" .. localize("k_round") .. ")"
-        card.joker_display_values.start_count = card.joker_display_values.start_count or card.ability.extra.rounds
+        card.joker_display_values.start_count = card.joker_display_values.start_count or card.ability.extra.uses
     end
 }
 JokerDisplay.Definitions.j_cracker_grahamcracker = {

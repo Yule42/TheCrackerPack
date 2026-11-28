@@ -2,9 +2,9 @@ SMODS.Joker{ --Chocolate Coin
     key = "chocolatecoin",
     config = {
         extra = {
-            money = 3,
-            rounds = 5,
-            rounds_mod = 1
+            cards = 10,
+            cards_left = 10,
+            uses = 2
         }
     },
     pos = {
@@ -26,34 +26,36 @@ SMODS.Joker{ --Chocolate Coin
     atlas = 'Jokers',
     loc_vars = function(self, info_queue, card)
     if card and card.area and card.area.config.collection then info_queue[#info_queue+1] = {set = 'Other', vars = {'lumahoneyy', 'sophiedeergirl'}, key = 'artist_credits_cracker'} end
-        return {vars = {card.ability.extra.money, card.ability.extra.rounds}}
-    end,
-    calc_dollar_bonus = function(self, card)
-        local bonus = card.ability.extra.money
-        if card.ability.extra.rounds <= 0 then
-            SMODS.destroy_cards(card, { pinch_anim = true })
-        end
-        if bonus > 0 then return bonus end
+        info_queue[#info_queue + 1] = G.P_SEALS.Gold
+        return {vars = {card.ability.extra.cards_left, card.ability.extra.cards, card.ability.extra.uses}}
     end,
     calculate = function(self, card, context)
-        if context.end_of_round and not context.blueprint and not context.repetition and not context.individual then
-            SMODS.scale_card(card, {
-                ref_table = card.ability.extra,
-                ref_value = "rounds",
-                scalar_value = "rounds_mod",
-                operation = "-",
-                no_message = true
-            })
-            if card.ability.extra.rounds <= 0 then
-                return {
-                    message = localize('k_eaten_ex'),
-                    colour = G.C.FILTER
-                }
-            else
-                return {
-                    message = tostring(card.ability.extra.rounds),
-                    colour = G.C.FILTER
-                }
+        if context.before and not context.blueprint then
+            for _, scored_card in ipairs(context.scoring_hand) do
+                card.ability.extra.cards_left = card.ability.extra.cards_left - 1
+                if card.ability.extra.cards_left <= 0 then
+                    card.ability.extra.cards_left = card.ability.extra.cards
+                    scored_card:set_seal('Gold', nil, nil)
+                    G.E_MANAGER:add_event(Event({
+                        func = function()
+                            scored_card:juice_up()
+                            return true
+                        end
+                    }))
+                    card.ability.extra.uses = card.ability.extra.uses - 1
+                    if card.ability.extra.uses <= 0 then
+                        SMODS.destroy_cards(card, { pinch_anim = true })
+                        return {
+                            message = localize('k_eaten_ex'),
+                            colour = G.C.ATTENTION
+                        }
+                    else
+                        return {
+                            message = localize('k_cracker_sealed'),
+                            colour = G.C.ATTENTION
+                        }
+                    end
+                end
             end
         end
     end
