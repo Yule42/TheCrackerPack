@@ -1,3 +1,7 @@
+## v0.1.1.5
+### Fixes
+- Fixed the localization crashing
+
 ## v0.1.1.4
 ### Changes
 #### Jokers

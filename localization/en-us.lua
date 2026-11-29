@@ -918,7 +918,7 @@ return {
                     "is a {C:attention}#3#{},",
                     "destroy a played card",
                     "and gain {C:mult}+#2#{} Mult",
-                    "{C:inactive}(Currently {C:mult}+#1#{C:inactive} Mult)"
+                    "{C:inactive}(Currently {C:mult}+#1#{C:inactive} Mult)",
                     "{s:0.8}Poker hand changes at end of round",
                 }
             },
