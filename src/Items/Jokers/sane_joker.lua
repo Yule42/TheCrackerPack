@@ -64,7 +64,7 @@ SMODS.Joker{ -- Sane Joker
 			}
         elseif context.joker_main then
             return {
-                xmult = card.ability.extra.Xmult
+                mult = card.ability.extra.mult
             }
         end
     end
