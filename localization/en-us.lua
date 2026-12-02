@@ -835,7 +835,7 @@ return {
             j_cracker_ufo = {
                 name = "U.F.O.",
                 text = {
-                    "Every {C:attention}#3# {C:inactive}[#2#]{} hands,",
+                    "On {C:attention}first hand{} of round,",
                     "{C:attention}decrease{} level of played {C:attention}poker hand{},",
                     "add {C:attention}3X{} the lost {C:red}Mult{} to this Joker",
                     "{C:inactive}(Currently {C:red}+#1#{C:inactive} Mult{C:inactive})"
@@ -939,6 +939,16 @@ return {
                     "on cards in poker hand",
                 }
             },
+            j_cracker_mathematician = {
+                name = "Mathematician",
+                text = {
+                    "This Joker gains",
+                    "{C:blue}+#1#{} Chips when",
+                    "a {C:attention}#3#{} is scored",
+                    "{C:inactive}(Currently {C:blue}+#2#{C:inactive} Chips)",
+                    "{s:0.8}Numbered rank changes at end of round"
+                }
+            }
         },
         Edition = {
             e_cracker_prismatic = {

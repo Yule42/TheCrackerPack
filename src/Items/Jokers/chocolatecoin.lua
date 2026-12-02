@@ -15,7 +15,7 @@ SMODS.Joker{ --Chocolate Coin
         Food = true,
     },
     order = 25,
-    attributes = { 'economy', 'scaling', 'food' },
+    attributes = { 'modify_card', 'hands', 'food' },
     cost = 3,
     rarity = 1,
     blueprint_compat = false,
