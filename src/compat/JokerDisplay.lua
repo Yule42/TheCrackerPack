@@ -494,11 +494,20 @@ JokerDisplay.Definitions.j_cracker_ufo = {
     },
     reminder_text = {
         { text = "(" },
-        { ref_table = "card.ability.extra", ref_value = "counter" },
-        { text = "/" },
-        { ref_table = "card.ability.extra", ref_value = "counter_max" },
+        { ref_table = "card.joker_display_values", ref_value = "active_text" },
         { text = ")" },
     },
+    calc_function = function(card)
+        card.joker_display_values.is_active = G.GAME.current_round.hands_played == 0
+        card.joker_display_values.active_text = localize("jdis_" ..
+            (card.joker_display_values.is_active and "active" or "inactive"))
+    end,
+    style_function = function(card, text, reminder_text, extra)
+        if reminder_text and reminder_text.children and reminder_text.children[2] then
+            reminder_text.children[2].config.colour = card.joker_display_values.is_active and G.C.GREEN or
+                G.C.UI.TEXT_INACTIVE
+        end
+    end
 }
 JokerDisplay.Definitions.j_cracker_raffle_ticket = {
     reminder_text = {
@@ -601,5 +610,22 @@ JokerDisplay.Definitions.j_cracker_nigiri = {
     reminder_text_config = { scale = 0.35 },
     calc_function = function(card)
         card.joker_display_values.start_count = card.joker_display_values.start_count or card.ability.extra.cards
+    end
+}
+
+JokerDisplay.Definitions.j_cracker_mathematician = {
+    text = {
+        { text = "+" },
+        { ref_table = "card.joker_display_values", ref_value = "chips", retrigger_type = "mult" }
+    },
+    extra = {
+        {
+            { text = "(" },
+            { ref_table = "card.joker_display_values", ref_value = "rank" },
+            { text = ")" },
+        }
+    },
+    calc_function = function(card)
+        card.joker_display_values.rank = localize((G.GAME.current_round.cracker_math_card or {}).rank or '10', 'ranks')
     end
 }

@@ -3,6 +3,7 @@ Cracker.jokers = {
     "baserunner",
     "membershipcard",
     "saltinecracker",
+    "mathematician",
     "alcoholicsoda",
     "highroller",
     "grahamcracker",
