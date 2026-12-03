@@ -914,10 +914,8 @@ return {
             j_cracker_sane_joker = {
                 name = "Sane Joker",
                 text = {
-                    "If {C:attention}poker hand",
-                    "is a {C:attention}#3#{},",
-                    "destroy a played card",
-                    "and gain {C:mult}+#2#{} Mult",
+                    "If {C:attention}poker hand is a {C:attention}#3#{},",
+                    "destroy a played card and gain {C:mult}+#2#{} Mult",
                     "{C:inactive}(Currently {C:mult}+#1#{C:inactive} Mult)",
                     "{s:0.8}Poker hand changes at end of round",
                 }
@@ -942,11 +940,29 @@ return {
             j_cracker_mathematician = {
                 name = "Mathematician",
                 text = {
-                    "This Joker gains",
-                    "{C:blue}+#1#{} Chips when",
-                    "a {C:attention}#3#{} is scored",
+                    "This Joker gains {C:blue}+#1#{} Chips",
+                    "when a {C:attention}#3#{} is scored",
                     "{C:inactive}(Currently {C:blue}+#2#{C:inactive} Chips)",
                     "{s:0.8}Numbered rank changes at end of round"
+                }
+            },
+            j_cracker_critic = {
+                name = "Critic",
+                text = {
+                    "This Joker gains",
+                    "{C:blue}+#1#{} Chips at {C:attention}end of round",
+                    "for each held {C:attention}Food Joker",
+                    "{C:inactive}(Currently {C:blue}+#2#{C:inactive} Chips)",
+                }
+            },
+            j_cracker_investor = {
+                name = "Investor",
+                text = {
+                    "Go up to {C:red}-$#1#{} in debt",
+                    "for each round this Joker is held,",
+                    "destroyed if in debt for",
+                    "{C:attention}#3#{} {C:inactive}[#4#]{} consecutive rounds",
+                    "{C:inactive}(Currently {C:red}-$#1#{C:inactive})"
                 }
             }
         },
@@ -1520,7 +1536,8 @@ return {
             k_cracker_plus_tag="+1 Tag",
             k_cracker_card_pack_yellow='Card Pack (Yellow Deck)',
             k_cracker_enhanced_ex='Enhanced!',
-            k_cracker_sealed='Sealed!'
+            k_cracker_sealed='Sealed!',
+            k_cracker_divested_ex='Divested!',
         },
         v_dictionary = {
             a_cracker_hands_minus="-#1# Hands",

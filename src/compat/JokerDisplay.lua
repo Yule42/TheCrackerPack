@@ -14,7 +14,7 @@ JokerDisplay.Definitions.j_cracker_saltinecracker = {
     extra_config = { colour = G.C.GREEN, scale = 0.3 },
     calc_function = function(card)
         local numerator, denominator = SMODS.get_probability_vars(card, 1, card.ability.extra.odds, 'cracker_Saltine Cracker')
-        card.joker_display_values.chips = card.ability.extra.chips * (G.GAME.current_round.hands_played + 1)
+        card.joker_display_values.chips = card.ability.extra.chips * ((G.GAME.blind.in_blind and G.GAME.current_round.hands_played or 0) + 1)
         card.joker_display_values.odds = localize { type = 'variable', key = "jdis_odds", vars = { numerator, denominator } }
     end,
 }
