@@ -7,6 +7,7 @@ Cracker.jokers = {
     "alcoholicsoda",
     "highroller",
     "grahamcracker",
+    "hunter",
     "northstar",
     "freezer",
     "spider",

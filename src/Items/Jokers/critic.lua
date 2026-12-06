@@ -55,22 +55,3 @@ SMODS.Joker{ -- Critic
         end
     end
 }
-
-local function reset_cracker_math_rank()
-    G.GAME.current_round.cracker_math_card = { rank = '10' }
-    local valid_math_cards = {}
-    for _, playing_card in ipairs(G.playing_cards) do
-        if not SMODS.has_no_rank(playing_card) and not (SMODS.Ranks[playing_card.base.value] and SMODS.Ranks[playing_card.base.value].face) and not (playing_card.base.value == 'Ace') then
-            valid_math_cards[#valid_math_cards + 1] = playing_card
-        end
-    end
-    local math_card = pseudorandom_element(valid_math_cards, 'cracker_math'..G.GAME.round_resets.ante)
-    if math_card then
-        G.GAME.current_round.cracker_math_card.rank = math_card.base.value
-        G.GAME.current_round.cracker_math_card.id = math_card.base.id
-    end
-end
-
-function SMODS.current_mod.reset_game_globals(run_start)
-    reset_cracker_math_rank()
-end

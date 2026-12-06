@@ -67,6 +67,7 @@ SMODS.Attribute {
 assert(SMODS.load_file('utils/functions.lua'))()
 assert(SMODS.load_file('utils/tabs.lua'))()
 assert(SMODS.load_file('utils/enabled_content.lua'))()
+assert(SMODS.load_file('utils/other_ui.lua'))()
 
 Cracker.load_files('src/Items/Jokers', Cracker.jokers)
 
@@ -99,23 +100,23 @@ end]]
 assert(SMODS.load_file('src/expansion_2/patchwork_deck.lua'))() -- always at the last of the list of decks for an obvious reason
 
 if next(SMODS.find_mod('partner')) then
-	SMODS.Atlas {
-		key = 'Partner',
-		path = "Partners.png",
-		px = 46,
-		py = 58
-	}
-	assert(SMODS.load_file('src/compat/Partner.lua'))()
+    SMODS.Atlas {
+        key = 'Partner',
+        path = "Partners.png",
+        px = 46,
+        py = 58
+    }
+    assert(SMODS.load_file('src/compat/Partner.lua'))()
 end
 
 if CardSleeves then
-	SMODS.Atlas {
-		key = 'sleeves',
-		path = "sleeves.png",
-		px = 73,
-		py = 95
-	}
-	assert(SMODS.load_file('src/compat/CardSleeves.lua'))()
+    SMODS.Atlas {
+        key = 'sleeves',
+        path = "sleeves.png",
+        px = 73,
+        py = 95
+    }
+    assert(SMODS.load_file('src/compat/CardSleeves.lua'))()
 end
 
 assert(SMODS.load_file('src/expansion_2/deck_vouchers.lua'))()

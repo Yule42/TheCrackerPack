@@ -1,0 +1,70 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 1
+
+[[patches]]
+[patches.pattern]
+target = "game.lua"
+pattern = "self.deck = CardArea("
+position = "before"
+payload = '''
+self.cracker_destroyed_cards = CardArea(
+    0, 0,
+    CAI.discard_W,CAI.discard_H,
+    {card_limit = 1e308, type = 'discard'})
+self.cracker_destroyed_cards.states.visible = false
+'''
+match_indent = true
+times = 1
+
+[[patches]]
+[patches.pattern]
+target = "game.lua"
+pattern = "table.insert(G.playing_cards, v)"
+position = "at"
+payload = '''
+if v.cracker_destroyed_card then
+    if v.area ~= G.cracker_destroyed_cards then
+        if v.area then v.area:remove_card(v) end
+        G.cracker_destroyed_cards:emplace(v)
+    end
+elseif v.area ~= G.cracker_destroyed_cards then
+    table.insert(G.playing_cards, v)
+end
+'''
+match_indent = true
+times = 1
+
+[[patches]]
+[patches.pattern]
+target = "card.lua"
+pattern = "playing_card = self.playing_card,"
+position = "after"
+payload = '''
+cracker_destroyed_card = self.cracker_destroyed_card,
+'''
+match_indent = true
+times = 1
+
+[[patches]]
+[patches.pattern]
+target = "card.lua"
+pattern = "self.playing_card = cardTable.playing_card"
+position = "after"
+payload = '''
+self.cracker_destroyed_card = cardTable.cracker_destroyed_card
+'''
+match_indent = true
+times = 1
+
+[[patches]]
+[patches.pattern]
+target = "cardarea.lua"
+pattern = "function CardArea:align_cards()"
+position = "after"
+payload = '''
+if self == G.cracker_destroyed_cards then return end
+'''
+match_indent = true
+times = 1
