@@ -919,11 +919,11 @@ return {
                 }
             },
             j_cracker_opposites_attract = {
-                name = "Hunter",
+                name = "Opposites Attract",
                 text = {
-                    "{X:mult,C:white}X#1# {} Mult if poker hand",
-                    "contains the {C:attention}same rank",
-                    "as a card {C:attention}destroyed{} this run",
+                    "Each played {C:attention}King{} or {C:attention}2",
+                    "gives {C:chips}+#1#{} Chips and",
+                    "{C:mult}+#2#{} Mult when scored",
                 }
             },
         },
