@@ -918,6 +918,14 @@ return {
                     "as a card {C:attention}destroyed{} this run",
                 }
             },
+            j_cracker_opposites_attract = {
+                name = "Hunter",
+                text = {
+                    "{X:mult,C:white}X#1# {} Mult if poker hand",
+                    "contains the {C:attention}same rank",
+                    "as a card {C:attention}destroyed{} this run",
+                }
+            },
         },
         Edition = {
             e_cracker_prismatic = {
