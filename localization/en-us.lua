@@ -926,6 +926,14 @@ return {
                     "{C:mult}+#2#{} Mult when scored",
                 }
             },
+            j_cracker_booster_index = {
+                name = "Booster Index",
+                text = {
+                    "{X:mult,C:white}X#1# {} Mult if",
+                    "you have at least {C:money}$#2#{},",
+                    "{C:attention}+$#3#{} requirement per Ante",
+                }
+            },
         },
         Edition = {
             e_cracker_prismatic = {

@@ -44,6 +44,7 @@ Cracker.jokers = {
     "thrifty_joker",
     "chocolatecoin",
     "snail",
+    "booster_index",
     "tax_collector",
     "ufo",
     "thefalcon",
