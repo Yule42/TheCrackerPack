@@ -909,7 +909,15 @@ return {
                     "{C:attention}#3#{} {C:inactive}[#4#]{} consecutive rounds",
                     "{C:inactive}(Currently {C:red}-$#1#{C:inactive})"
                 }
-            }
+            },
+            j_cracker_hunter = {
+                name = "Hunter",
+                text = {
+                    "{X:mult,C:white}X#1# {} Mult if poker hand",
+                    "contains the {C:attention}same rank",
+                    "as a card {C:attention}destroyed{} this run",
+                }
+            },
         },
         Edition = {
             e_cracker_prismatic = {
@@ -1335,6 +1343,7 @@ return {
     },
     misc = {
         dictionary = {
+            b_cracker_destroyed_cards="Destroyed Cards",
             k_cracker_inactive="inactive",
             k_cracker_inactive_ex="Inactive...",
             k_cracker_eaten_crumble_ex="Crumbled!",
