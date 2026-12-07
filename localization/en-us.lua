@@ -997,6 +997,36 @@ return {
                     "{C:red}(NOT IMPLEMENTED)",
                 }
             },
+            j_cracker_lollipop = {
+                name = "Lollipop",
+                text = {
+                    "{C:chips}+50{} Chips,",
+                    "scoring an {C:attention}enhanced{} card",
+                    "permanently adds {C:chips}+15{} chips",
+                    "to it and this Joker",
+                    "loses {C:chips}5{} chips",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_newspaper = {
+                name = "Newspaper",
+                text = {
+                    "This Joker gains {C:mult}+1{} Mult if",
+                    "played {C:attention}poker hand{} has not",
+                    "already been played this round",
+                    "{C:inactive}(Currently {C:mult}+0{C:inactive} Mult)",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_collector = {
+                name = "Collector",
+                text = {
+                    "Vouchers are guaranteed",
+                    "to be {C:attention}upgraded{},",
+                    "if one is avaliable",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
         },
         Edition = {
             e_cracker_prismatic = {
@@ -1376,25 +1406,11 @@ return {
                     "Activated this run"
                 }
             },
-            cracker_orbit = {
-                name = "Art Notes",
-                text = {
-                    "Space-themed Joker",
-                }
-            },
             cracker_bucket_list = {
                 name = "Art Notes",
                 text = {
                     "Needs to be different from",
                     "To-Do List"
-                }
-            },
-            cracker_clown_melon = {
-                name = "Art Notes",
-                text = {
-                    "Play on 'Crown Melon',",
-                    "maybe something like that but with a Joker sticker,",
-                    "needs food joker bg"
                 }
             },
             cracker_painted_joker = {
@@ -1420,8 +1436,28 @@ return {
             cracker_rookie = {
                 name = "Art Notes",
                 text = {
-                    "Similar to basic Joker, but looks",
-                    "like a newcomer"
+                    "Similar to basic Joker like Baron or Luchador,",
+                    "but looks like a newcomer with mis-sized hat etc"
+                }
+            },
+            cracker_lollipop = {
+                name = "Art Notes",
+                text = {
+                    "Needs food joker bg",
+                }
+            },
+            cracker_newspaper = {
+                name = "Art Notes",
+                text = {
+                    "The newspaper is the 'whole' joker,",
+                    "like how Credit Card is",
+                }
+            },
+            cracker_collector = {
+                name = "Art Notes",
+                text = {
+                    "Similar to basic Joker like Baron or Luchador,",
+                    "has a 'distinguished' look (monocle, etc)",
                 }
             },
         },

@@ -25,7 +25,7 @@ SMODS.Joker{ --Chocolate Coin
     discovered = true,
     atlas = 'Jokers',
     loc_vars = function(self, info_queue, card)
-    if card and card.area and card.area.config.collection then info_queue[#info_queue+1] = {set = 'Other', vars = {'lumahoneyy', 'sophiedeergirl'}, key = 'artist_credits_cracker'} end
+        if card and card.area and card.area.config.collection then info_queue[#info_queue+1] = {set = 'Other', vars = {'lumahoneyy', 'sophiedeergirl'}, key = 'artist_credits_cracker'} end
         info_queue[#info_queue + 1] = G.P_SEALS.Gold
         return {vars = {card.ability.extra.cards_left, card.ability.extra.cards, card.ability.extra.uses}}
     end,
