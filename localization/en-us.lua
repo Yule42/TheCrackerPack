@@ -962,6 +962,41 @@ return {
                     "{C:red}(NOT IMPLEMENTED)",
                 }
             },
+            j_cracker_painted_joker = {
+                name = "Painted Joker",
+                text = {
+                    "{C:chips}+25{} Chips per {C:attention}unique suit",
+                    "scored this round",
+                    "{C:inactive}(Currently {C:chips}+0{C:inactive} Chips)",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_ancient_architecture = {
+                name = "Ancient Architecture",
+                text = {
+                    "Gives {C:mult}+3{} Mult",
+                    "per {C:attention}7{} drawn this round",
+                    "{C:inactive}(Currently {C:mult}+0{C:inactive} Mult)",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_inn = {
+                name = "Inn",
+                text = {
+                    "This Joker gains {C:chips}+2{} Chips",
+                    "per {C:attention}unique suit{} in discard",
+                    "{C:inactive}(Currently {C:chips}+0{C:inactive} Chips)",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_rookie = {
+                name = "Rookie",
+                text = {
+                    "Played cards give",
+                    "{C:mult}+2{} Mult when scored",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
         },
         Edition = {
             e_cracker_prismatic = {
@@ -1360,6 +1395,33 @@ return {
                     "Play on 'Crown Melon',",
                     "maybe something like that but with a Joker sticker,",
                     "needs food joker bg"
+                }
+            },
+            cracker_painted_joker = {
+                name = "Art Notes",
+                text = {
+                    "Basic 'Joker'",
+                    "using suit colors",
+                }
+            },
+            cracker_ancient_architecture = {
+                name = "Art Notes",
+                text = {
+                    "Depiction of one of the",
+                    "'7 wonders of the ancient world'",
+                }
+            },
+            cracker_inn = {
+                name = "Art Notes",
+                text = {
+                    "Similar to Castle"
+                }
+            },
+            cracker_rookie = {
+                name = "Art Notes",
+                text = {
+                    "Similar to basic Joker, but looks",
+                    "like a newcomer"
                 }
             },
         },
