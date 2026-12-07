@@ -934,6 +934,34 @@ return {
                     "{C:attention}+$#3#{} requirement per Ante",
                 }
             },
+            j_cracker_orbit = {
+                name = "Orbit",
+                text = {
+                    "If {C:attention}poker hand",
+                    "is not {C:attention}most played{},",
+                    "it is played as if it",
+                    "had {C:attention}3{} more levels",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_bucket_list = {
+                name = "Bucket List",
+                text = {
+                    "{C:chips}+10{} Chips per {C:attention}unique",
+                    "poker hand played this run",
+                    "{C:inactive}(Currently {C:chips}+0{C:inactive} Chips)",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_clown_melon = {
+                name = "Clown Melon",
+                text = {
+                    "{C:attention}+2{} card slots in shop,",
+                    "destroyed after {C:attention}5{}",
+                    "cards are purchased",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
         },
         Edition = {
             e_cracker_prismatic = {
@@ -1312,7 +1340,28 @@ return {
                 text = {
                     "Activated this run"
                 }
-            }
+            },
+            cracker_orbit = {
+                name = "Art Notes",
+                text = {
+                    "Space-themed Joker",
+                }
+            },
+            cracker_bucket_list = {
+                name = "Art Notes",
+                text = {
+                    "Needs to be different from",
+                    "To-Do List"
+                }
+            },
+            cracker_clown_melon = {
+                name = "Art Notes",
+                text = {
+                    "Play on 'Crown Melon',",
+                    "maybe something like that but with a Joker sticker,",
+                    "needs food joker bg"
+                }
+            },
         },
         Partner={
             pnr_cracker_pride = {
