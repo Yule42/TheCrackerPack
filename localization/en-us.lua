@@ -1027,6 +1027,39 @@ return {
                     "{C:red}(NOT IMPLEMENTED)",
                 }
             },
+            j_cracker_photo_album = {
+                name = "Photo Album",
+                text = {
+                    "Held Jokers appear",
+                    "{C:attention}3X{} more often",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_herbs_n_spices = {
+                name = "Herbs 'n Spices",
+                text = {
+                    "Reroll Boss Blind at no cost,",
+                    "up to {C:attention}5{} times",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_ringmaster = {
+                name = "Ringmaster",
+                text = {
+                    "Retrigger {C:attention}first",
+                    "held in hand card {C:attention}3{} times",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_spectrum = {
+                name = "Spectrum",
+                text = {
+                    "If played hand contains a {C:attention}Straight",
+                    "and at least {C:attention}3{} suits,",
+                    "give the Chips and Mult of {C:attention}Straight Flush",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
         },
         Edition = {
             e_cracker_prismatic = {
@@ -1458,6 +1491,27 @@ return {
                 text = {
                     "Similar to basic Joker like Baron or Luchador,",
                     "has a 'distinguished' look (monocle, etc)",
+                }
+            },
+            cracker_herbs_n_spices = {
+                name = "Art Notes",
+                text = {
+                    "Bunch of different spices",
+                    "in condiment cups?",
+                }
+            },
+            cracker_ringmaster = {
+                name = "Art Notes",
+                text = {
+                    "Similar to basic Joker like Baron or Luchador,",
+                    "has a traditional circus ringmaster outfit",
+                }
+            },
+            cracker_spectrum = {
+                name = "Art Notes",
+                text = {
+                    "Beam of light hitting a prism",
+                    "with a rainbow coming out",
                 }
             },
         },
