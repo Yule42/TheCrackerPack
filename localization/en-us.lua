@@ -973,6 +973,246 @@ return {
                     "as a card {C:attention}destroyed{} this run",
                 }
             },
+            j_cracker_opposites_attract = {
+                name = "Opposites Attract",
+                text = {
+                    "Each played {C:attention}King{} or {C:attention}2",
+                    "gives {C:chips}+#1#{} Chips and",
+                    "{C:mult}+#2#{} Mult when scored",
+                }
+            },
+            j_cracker_booster_index = {
+                name = "Booster Index",
+                text = {
+                    "{X:mult,C:white}X#1# {} Mult if",
+                    "you have at least {C:money}$#2#{},",
+                    "{C:attention}+$#3#{} requirement per Ante",
+                }
+            },
+            j_cracker_orbit = {
+                name = "Orbit",
+                text = {
+                    "If {C:attention}poker hand",
+                    "is not {C:attention}most played{},",
+                    "it is played as if it",
+                    "had {C:attention}3{} more levels",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_bucket_list = {
+                name = "Bucket List",
+                text = {
+                    "{C:chips}+10{} Chips per {C:attention}unique",
+                    "poker hand played this run",
+                    "{C:inactive}(Currently {C:chips}+0{C:inactive} Chips)",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_clown_melon = {
+                name = "Clown Melon",
+                text = {
+                    "{C:attention}+2{} card slots in shop,",
+                    "destroyed after {C:attention}5{}",
+                    "cards are purchased",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_painted_joker = {
+                name = "Painted Joker",
+                text = {
+                    "{C:chips}+25{} Chips per {C:attention}unique suit",
+                    "scored this round",
+                    "{C:inactive}(Currently {C:chips}+0{C:inactive} Chips)",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_ancient_architecture = {
+                name = "Ancient Architecture",
+                text = {
+                    "Gives {C:mult}+3{} Mult",
+                    "per {C:attention}7{} drawn this round",
+                    "{C:inactive}(Currently {C:mult}+0{C:inactive} Mult)",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_inn = {
+                name = "Inn",
+                text = {
+                    "This Joker gains {C:chips}+2{} Chips",
+                    "per {C:attention}unique suit{} in discard",
+                    "{C:inactive}(Currently {C:chips}+0{C:inactive} Chips)",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_rookie = {
+                name = "Rookie",
+                text = {
+                    "Played cards give",
+                    "{C:mult}+2{} Mult when scored",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_lollipop = {
+                name = "Lollipop",
+                text = {
+                    "{C:chips}+50{} Chips,",
+                    "scoring an {C:attention}enhanced{} card",
+                    "permanently adds {C:chips}+15{} chips",
+                    "to it and this Joker",
+                    "loses {C:chips}5{} chips",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_newspaper = {
+                name = "Newspaper",
+                text = {
+                    "This Joker gains {C:mult}+#2#{} Mult if",
+                    "played {C:attention}poker hand{} has not",
+                    "already been played this round",
+                    "{C:inactive}(Currently {C:mult}+#1#{C:inactive} Mult)",
+                    "{C:inactive}(Hands played: #3#)",
+                }
+            },
+            j_cracker_collector = {
+                name = "Collector",
+                text = {
+                    "Vouchers are guaranteed",
+                    "to be {C:attention}upgraded{},",
+                    "if one is avaliable",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_photo_album = {
+                name = "Photo Album",
+                text = {
+                    "Held Jokers appear",
+                    "{C:attention}3X{} more often",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_herbs_n_spices = {
+                name = "Herbs 'n Spices",
+                text = {
+                    "Reroll Boss Blind at no cost,",
+                    "up to {C:attention}5{} times",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_ringmaster = {
+                name = "Ringmaster",
+                text = {
+                    "Retrigger {C:attention}first",
+                    "held in hand card {C:attention}3{} times",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_spectrum = {
+                name = "Spectrum",
+                text = {
+                    "If played hand contains a {C:attention}Straight",
+                    "and at least {C:attention}3{} suits,",
+                    "give the Chips and Mult of {C:attention}Straight Flush",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_advisor = {
+                name = "Advisor",
+                text = {
+                    "Earn {C:money}$2{}",
+                    "when a Joker {C:attention}scales",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_cutting_room = {
+                name = "Cutting Room",
+                text = {
+                    "{C:chips}+8{} Chips for",
+                    "every card {C:attention}destroyed{} this run",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_shredder = {
+                name = "Shredder",
+                text = {
+                    "When {C:attention}Booster Pack{} is skipped,",
+                    "destroy {C:attention}2{} random unenhanced",
+                    "cards in full deck",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_house_rulebook = {
+                name = "House Rulebook",
+                text = {
+                    "{C:attention}Stone Cards{} count",
+                    "as {C:attention}their own rank",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_sorcerer = {
+                name = "Sorcerer",
+                text = {
+                    "A {C:attention}selected{} card",
+                    "gains {C:mult}+3{} Mult and {C:chips}+15{} Chips",
+                    "when any {C:tarot}Tarot{} card is used",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_crowd = {
+                name = "Crowd",
+                text = {
+                    "When round begins,",
+                    "a random card in hand",
+                    "becomes a playing card {C:attention}scored",
+                    "during the {C:attention}last round",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_joker_card = {
+                name = "Joker Card",
+                text = {
+                    "Poker hands that require {C:attention}duplicate ranks",
+                    "require {C:attention}one less{} card to make",
+                    "{C:inactive}(ex: {C:attention}10 10 4 4{C:inactive} -> {C:attention}Full House{C:inactive})",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_peanut_brittle = {
+                name = "Peanut Brittle",
+                text = {
+                    "Sell this card to destroy all cards",
+                    "in deck with {C:attention}highest or lowest",
+                    "rank in full deck",
+                    "{C:inactive}(Chosen on spawn)",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_treasure_chest = {
+                name = "Treasure Chest",
+                text = {
+                    "Gives {X:mult,C:white}X0.2{} Mult",
+                    "for each {C:money}$1{} earned",
+                    "this {C:attention}Blind",
+                    "{C:inactive}(Currently {X:mult,C:white}X#1#{C:inactive} Mult){}",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_watermelon = {
+                name = "Watermelon",
+                text = {
+                    "{C:attention}+4{} hand size, reduces by {C:attention}1{}",
+                    "if poker hand contains less than {C:attention}5{} cards,",
+                    "then decrease requirement by {C:attention}1",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_pomegranate = {
+                name = "Pomegranate",
+                text = {
+                    "The next {C:attention}10{} {C:attention}listed",
+                    "{C:green,E:1,S:1.1}probabilities{} are {C:attention}guaranteed",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
         },
         Edition = {
             e_cracker_prismatic = {
