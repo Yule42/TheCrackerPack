@@ -1060,6 +1060,104 @@ return {
                     "{C:red}(NOT IMPLEMENTED)",
                 }
             },
+            j_cracker_advisor = {
+                name = "Advisor",
+                text = {
+                    "Earn {C:money}$2{}",
+                    "when a Joker {C:attention}scales",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_cutting_room = {
+                name = "Cutting Room",
+                text = {
+                    "{C:chips}+8{} Chips for",
+                    "every card {C:attention}destroyed{} this run",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_shredder = {
+                name = "Shredder",
+                text = {
+                    "When {C:attention}Booster Pack{} is skipped,",
+                    "destroy {C:attention}2{} random unenhanced",
+                    "cards in full deck",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_house_rulebook = {
+                name = "House Rulebook",
+                text = {
+                    "{C:attention}Stone Cards{} count",
+                    "as {C:attention}their own rank",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_sorcerer = {
+                name = "Sorcerer",
+                text = {
+                    "A {C:attention}selected{} card",
+                    "gains {C:mult}+3{} Mult and {C:chips}+15{} Chips",
+                    "when any {C:tarot}Tarot{} card is used",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_crowd = {
+                name = "Crowd",
+                text = {
+                    "When round begins,",
+                    "a random card in hand",
+                    "becomes a playing card {C:attention}scored",
+                    "during the {C:attention}last round",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_joker_card = {
+                name = "Joker Card",
+                text = {
+                    "Poker hands that require {C:attention}duplicate ranks",
+                    "require {C:attention}one less{} card to make",
+                    "{C:inactive}(ex: {C:attention}10 10 4 4{C:inactive} -> {C:attention}Full House{C:inactive})",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_peanut_brittle = {
+                name = "Peanut Brittle",
+                text = {
+                    "Sell this card to destroy all cards",
+                    "in deck with {C:attention}highest or lowest",
+                    "rank in full deck",
+                    "{C:inactive}(Chosen on spawn)",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_treasure_chest = {
+                name = "Treasure Chest",
+                text = {
+                    "Gives {X:mult,C:white}X0.2{} Mult",
+                    "for each {C:money}$1{} earned",
+                    "this {C:attention}Blind",
+                    "{C:inactive}(Currently {X:mult,C:white}X#1#{C:inactive} Mult){}",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_watermelon = {
+                name = "Watermelon",
+                text = {
+                    "{C:attention}+4{} hand size, reduces by {C:attention}1{}",
+                    "if poker hand contains less than {C:attention}5{} cards,",
+                    "then decrease requirement by {C:attention}1",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
+            j_cracker_pomegranate = {
+                name = "Pomegranate",
+                text = {
+                    "The next {C:attention}10{} {C:attention}listed",
+                    "{C:green,E:1,S:1.1}probabilities{} are {C:attention}guaranteed",
+                    "{C:red}(NOT IMPLEMENTED)",
+                }
+            },
         },
         Edition = {
             e_cracker_prismatic = {
@@ -1512,6 +1610,66 @@ return {
                 text = {
                     "Beam of light hitting a prism",
                     "with a rainbow coming out",
+                }
+            },
+            cracker_advisor = {
+                name = "Art Notes",
+                text = {
+                    "Similar to basic Joker like Baron or Luchador",
+                }
+            },
+            cracker_cutting_room = {
+                name = "Art Notes",
+                text = {
+                    "Based off 'cutting room floor',",
+                    "scissors cutting out an unused joker like",
+                    "Chaos Theory out of a spritesheet",
+                }
+            },
+            cracker_shredder = {
+                name = "Art Notes",
+                text = {
+                    "Paper shredder, maybe no 'card'",
+                    "and is instead the object itself",
+                }
+            },
+            cracker_sorcerer = {
+                name = "Art Notes",
+                text = {
+                    "Similar to basic Joker like Baron or Luchador,",
+                    "wearing a cone-shaped hat perhaps"
+                }
+            },
+            cracker_joker_card = {
+                name = "Art Notes",
+                text = {
+                    "Traditional-looking Joker card",
+                    "in a normal deck"
+                }
+            },
+            cracker_peanut_brittle = {
+                name = "Art Notes",
+                text = {
+                    "Needs food joker bg",
+                }
+            },
+            cracker_treasure_chest = {
+                name = "Art Notes",
+                text = {
+                    "maybe no 'card'",
+                    "and is instead the object itself",
+                }
+            },
+            cracker_watermelon = {
+                name = "Art Notes",
+                text = {
+                    "Needs food joker bg",
+                }
+            },
+            cracker_pomegranate = {
+                name = "Art Notes",
+                text = {
+                    "Needs food joker bg",
                 }
             },
         },
