@@ -1011,11 +1011,11 @@ return {
             j_cracker_newspaper = {
                 name = "Newspaper",
                 text = {
-                    "This Joker gains {C:mult}+1{} Mult if",
+                    "This Joker gains {C:mult}+#2#{} Mult if",
                     "played {C:attention}poker hand{} has not",
                     "already been played this round",
-                    "{C:inactive}(Currently {C:mult}+0{C:inactive} Mult)",
-                    "{C:red}(NOT IMPLEMENTED)",
+                    "{C:inactive}(Currently {C:mult}+#1#{C:inactive} Mult)",
+                    "{C:inactive}(Hands played: #3#)",
                 }
             },
             j_cracker_collector = {
