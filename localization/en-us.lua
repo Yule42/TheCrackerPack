@@ -956,10 +956,9 @@ return {
             j_cracker_clown_melon = {
                 name = "Clown Melon",
                 text = {
-                    "{C:attention}+2{} card slots in shop,",
-                    "destroyed after {C:attention}5{}",
+                    "{C:attention}+#1#{} card slots in shop,",
+                    "destroyed after {C:attention}#2#{}",
                     "cards are purchased",
-                    "{C:red}(NOT IMPLEMENTED)",
                 }
             },
             j_cracker_painted_joker = {
