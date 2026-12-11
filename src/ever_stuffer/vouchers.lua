@@ -68,7 +68,7 @@ Cracker.card_pack_calculate = {
                     G.GAME.consumeable_buffer = G.GAME.consumeable_buffer + 1
                     G.E_MANAGER:add_event(Event({
                         func = function()
-                            SMODS.add_card{ set = "Tarot", key = 'c_hanged_man' }
+                            SMODS.add_card{ set = "Tarot", key = 'c_death' }
                             G.GAME.consumeable_buffer = 0
                             return true
                         end
@@ -89,7 +89,7 @@ Cracker.card_pack_localize = {
         return { 1 }
     end,
     b_abandoned = function(self, info_queue, card, vars)
-        info_queue[#info_queue + 1] = G.P_CENTERS.c_hanged_man
+        info_queue[#info_queue + 1] = G.P_CENTERS.c_death
     end,
 }
 

@@ -1356,7 +1356,7 @@ return {
                 name = 'Card Pack',
                 text = {
                     '{C:inactive}(Abandoned Deck)',
-                    'Recieve {C:tarot}The Hanged Man',
+                    'Recieve {C:tarot}Death',
                     'when a {C:attention}playing card',
                     'is added to deck',
                     '{C:inactive}(Must have room)'
