@@ -46,6 +46,7 @@ SMODS.Joker{ -- Orbit
             local hand = G.GAME.hands[temp.hand]
             hand.chips = hand.chips - temp.chips
             hand.mult = hand.mult - temp.mult
+            G.GAME.cracker_temp_hand_level = nil
         end
     end
 }
