@@ -43,6 +43,7 @@ Cracker.jokers = {
     "sacramentalkatana",
     "shrimpcocktail",
     "thrifty_joker",
+    "orbit",
     "chocolatecoin",
     "snail",
     "tax_collector",
