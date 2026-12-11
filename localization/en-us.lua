@@ -972,10 +972,9 @@ return {
             j_cracker_ancient_architecture = {
                 name = "Ancient Architecture",
                 text = {
-                    "Gives {C:mult}+3{} Mult",
+                    "Gives {C:mult}+#2#{} Mult",
                     "per {C:attention}7{} drawn this round",
-                    "{C:inactive}(Currently {C:mult}+0{C:inactive} Mult)",
-                    "{C:red}(NOT IMPLEMENTED)",
+                    "{C:inactive}(Currently {C:mult}+#1#{C:inactive} Mult)",
                 }
             },
             j_cracker_inn = {
