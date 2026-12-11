@@ -994,9 +994,8 @@ return {
                 text = {
                     "If {C:attention}poker hand",
                     "is not {C:attention}most played{},",
-                    "it is played as if it",
-                    "had {C:attention}3{} more levels",
-                    "{C:red}(NOT IMPLEMENTED)",
+                    "it has an additional {C:attention}3{} levels",
+                    "of {C:blue}Chips{} and {C:red}Mult",
                 }
             },
             j_cracker_bucket_list = {
