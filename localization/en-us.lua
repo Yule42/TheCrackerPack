@@ -937,10 +937,11 @@ return {
             j_cracker_orbit = {
                 name = "Orbit",
                 text = {
-                    "If {C:attention}poker hand",
-                    "is not {C:attention}most played{},",
-                    "it has an additional {C:attention}3{} levels",
-                    "of {C:blue}Chips{} and {C:red}Mult",
+                    "If poker hand",
+                    "is not {C:attention}most played,",
+                    "give {C:blue}Chips{} and {C:red}Mult{}",
+                    "equal to {C:attention}3{} levels of poker hand",
+                    "before cards are scored",
                 }
             },
             j_cracker_bucket_list = {
