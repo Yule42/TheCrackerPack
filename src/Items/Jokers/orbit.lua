@@ -12,7 +12,7 @@ SMODS.Joker{ -- Orbit
     attributes = { },
     cost = 4,
     rarity = 1,
-    blueprint_compat = false,
+    blueprint_compat = true,
     eternal_compat = true,
     perishable_compat = true,
     unlocked = true,
@@ -23,30 +23,21 @@ SMODS.Joker{ -- Orbit
         return {vars = {}}
     end,
     calculate = function(self, card, context)
-        if context.before and not context.blueprint then
-            local most_played_count = 0
-
-            for _, hand in pairs(G.GAME.hands) do
-                most_played_count = math.max(most_played_count, hand.played)
+        if context.initial_scoring_step then
+            local most_played = true
+            local play_more_than = (G.GAME.hands[context.scoring_name].played or 0)
+            for handname, values in pairs(G.GAME.hands) do
+                if handname ~= context.scoring_name and values.played >= play_more_than and SMODS.is_poker_hand_visible(handname) then
+                    most_played = false
+                    break
+                end
             end
-
-            if G.GAME.hands[context.scoring_name].played < most_played_count then
-                local hand = G.GAME.hands[context.scoring_name]
-
-                hand.chips = hand.chips + 3 * hand.l_chips
-                hand.mult = hand.mult + 3 * hand.l_mult
-                G.GAME.cracker_temp_hand_level = {
-                    hand = context.scoring_name,
-                    chips = 3 * hand.l_chips,
-                    mult = 3 * hand.l_mult
+            if not most_played then
+                return {
+                    chips = G.GAME.hands[context.scoring_name].l_chips * 3,
+                    mult = G.GAME.hands[context.scoring_name].l_mult * 3,
                 }
             end
-        elseif context.after and G.GAME.cracker_temp_hand_level and not context.blueprint then
-            local temp = G.GAME.cracker_temp_hand_level
-            local hand = G.GAME.hands[temp.hand]
-            hand.chips = hand.chips - temp.chips
-            hand.mult = hand.mult - temp.mult
-            G.GAME.cracker_temp_hand_level = nil
         end
     end
 }
