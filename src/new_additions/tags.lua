@@ -212,7 +212,7 @@ SMODS.Tag {
         return {vars = {tag.config.money}}
     end,
     in_pool = function(self, args)
-        if not args.source then
+        if args and not args.source then
             return true
         end
         return false
