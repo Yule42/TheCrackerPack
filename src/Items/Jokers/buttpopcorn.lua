@@ -22,7 +22,7 @@ SMODS.Joker{ --Buttered Popcorn
     eternal_compat = false,
     perishable_compat = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
     yes_pool_flag = 'popcorn_eaten',
     

@@ -2,7 +2,7 @@ Partner_API.Partner{
     key = "pride",
     name = "Pride Partner",
     unlocked = true,
-    discovered = true,
+    discovered = false,
     pos = {x = 0, y = 0},
     loc_txt = {},
     atlas = "Partner",
@@ -27,7 +27,7 @@ Partner_API.Partner{
                 G.E_MANAGER:add_event(Event({
                     func = (function()
                         card_eval_status_text(card, 'extra', nil, nil, nil, {
-                            message = localize('k_cracker_inactive_ex'),
+                            message = localize('k_inactive_ex'),
                             colour = G.C.FILTER,
                             delay = 0.45, 
                             card = card
@@ -63,7 +63,7 @@ Partner_API.Partner{
     key = "performer",
     name = "Performer Partner",
     unlocked = true,
-    discovered = true,
+    discovered = false,
     pos = {x = 1, y = 0},
     loc_txt = {},
     atlas = "Partner",

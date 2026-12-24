@@ -22,7 +22,7 @@ SMODS.Joker{ --Saltine Cracker
     eternal_compat = false,
     perishable_compat = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
     no_pool_flag = 'saltine_cracker_eaten',
     loc_vars = function(self, info_queue, card)

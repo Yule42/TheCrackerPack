@@ -18,7 +18,7 @@ SMODS.Joker{ --High Roller
     eternal_compat = true,
     perishable_compat = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
     enhancement_gate = 'm_lucky',
     loc_vars = function(self, info_queue, card)

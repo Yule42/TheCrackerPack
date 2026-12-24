@@ -903,7 +903,7 @@ return {
             j_cracker_investor = {
                 name = "Investor",
                 text = {
-                    "Go up to {C:red}-$#1#{} in debt",
+                    "Go {C:red}-$#2#{} in debt",
                     "for each round this Joker is held,",
                     "destroyed if in debt for",
                     "{C:attention}#3#{} {C:inactive}[#4#]{} consecutive rounds",
@@ -921,7 +921,7 @@ return {
             j_cracker_opposites_attract = {
                 name = "Opposites Attract",
                 text = {
-                    "Each played {C:attention}King{} or {C:attention}2",
+                    "Each played {C:attention}King{} and {C:attention}2",
                     "gives {C:chips}+#1#{} Chips and",
                     "{C:mult}+#2#{} Mult when scored",
                 }

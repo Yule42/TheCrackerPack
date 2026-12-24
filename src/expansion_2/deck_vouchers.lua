@@ -5,7 +5,7 @@ SMODS.Voucher {
         y = 0
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 15,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -47,7 +47,7 @@ SMODS.Voucher {
         y = 2
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 15,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -89,7 +89,7 @@ SMODS.Voucher {
         y = 2
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 10,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -168,7 +168,7 @@ SMODS.Voucher {
         y = 2
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 15,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -211,7 +211,7 @@ SMODS.Voucher {
         y = 2
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 15,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -255,7 +255,7 @@ SMODS.Voucher {
         y = 3
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 10,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -334,7 +334,7 @@ SMODS.Voucher {
         y = 0
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 15,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -398,7 +398,7 @@ SMODS.Voucher {
         y = 2
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 15,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -452,7 +452,7 @@ SMODS.Voucher {
         y = 3
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 15,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -505,7 +505,7 @@ SMODS.Voucher {
         y = 3
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 15,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -551,7 +551,7 @@ SMODS.Voucher {
         y = 4
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 15,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -615,7 +615,7 @@ SMODS.Voucher {
         y = 3
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 15,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -656,7 +656,7 @@ SMODS.Voucher {
         y = 4
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 15,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -716,7 +716,7 @@ SMODS.Voucher {
         y = 2
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 15,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -756,7 +756,7 @@ SMODS.Voucher {
         y = 3
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 15,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -857,7 +857,7 @@ SMODS.Voucher {
         y = 0
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 15,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -922,7 +922,7 @@ SMODS.Voucher {
         y = 0
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 10,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -984,7 +984,7 @@ SMODS.Voucher {
         y = 0
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 20,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -1043,7 +1043,7 @@ SMODS.Voucher {
         y = 0
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 20,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -1102,7 +1102,7 @@ SMODS.Voucher {
         y = 0
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 10,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -1179,7 +1179,7 @@ SMODS.Voucher {
         y = 0
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 10,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then
@@ -1227,7 +1227,7 @@ SMODS.Voucher {
         y = 0
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     cost = 10,
     in_pool = function(self, args)
         if G.GAME.selected_back.effect.center.key == 'b_cracker_patchwork' then

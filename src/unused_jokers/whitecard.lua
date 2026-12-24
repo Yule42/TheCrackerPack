@@ -17,7 +17,7 @@ SMODS.Joker{ --White Card
     eternal_compat = true,
     perishable_compat = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
 
     loc_vars = function(self, info_queue, card)

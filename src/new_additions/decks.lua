@@ -6,7 +6,7 @@
         y = 0,
     },
     atlas = 'Backs',
-    discovered = true,
+    discovered = false,
     config = {
         unbanned_on_even = {}
     },
@@ -59,7 +59,7 @@ SMODS.Back{ -- Solar Deck
         y = 0,
     },
     atlas = 'Backs',
-    discovered = true,
+    discovered = false,
     loc_vars = function(self, info_queue, center)
         return {vars = {}}
     end,
@@ -123,7 +123,7 @@ SMODS.Back{ -- White Deck
         y = 0,
     },
     atlas = 'Backs',
-    discovered = true,
+    discovered = false,
     loc_vars = function(self, info_queue, center)
         return {vars = {}}
     end,
@@ -158,7 +158,7 @@ SMODS.Back{ -- Void Deck
         y = 0,
     },
     atlas = 'Backs',
-    discovered = true,
+    discovered = false,
     loc_vars = function(self, info_queue, center)
         return {vars = {}}
     end,

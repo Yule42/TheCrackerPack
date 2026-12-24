@@ -5,7 +5,7 @@ SMODS.Voucher {
         y = 0
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Vouchers',
     config = {
         extra = {
@@ -29,7 +29,7 @@ SMODS.Voucher {
         y = 0
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Vouchers',
     config = {
         extra = {
@@ -53,7 +53,7 @@ SMODS.Voucher {
         y = 0
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Vouchers',
     config = {
         extra = {
@@ -76,7 +76,7 @@ SMODS.Voucher {
         y = 0
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Vouchers',
     config = {
         extra = {
@@ -101,7 +101,7 @@ SMODS.Voucher {
             y = 0
         },
         unlocked = true,
-        discovered = true,
+        discovered = false,
         atlas = 'Vouchers',
         config = {
             extra = {
@@ -127,7 +127,7 @@ SMODS.Voucher {
             y = 0
         },
         unlocked = true,
-        discovered = true,
+        discovered = false,
         atlas = 'Vouchers',
         config = {
             extra = {
