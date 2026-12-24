@@ -19,7 +19,7 @@ SMODS.Joker{ -- Investor
     eternal_compat = false,
     perishable_compat = false,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
 
     loc_vars = function(self, info_queue, card)
@@ -58,6 +58,8 @@ SMODS.Joker{ -- Investor
                         message = card.ability.extra.rounds..'/'..card.ability.extra.rounds_max
                     }
                 end
+            else
+                card.ability.extra.rounds = 0
             end
         end
     end

@@ -21,7 +21,7 @@ local function get_available_voucher_upgrades(reserved_upgrades)
             for center_key, center in pairs(G.P_CENTERS) do
                 if center.set == 'Voucher' and type(center.requires) == 'table' and not G.GAME.used_vouchers[center_key] then
                     for _, requirement in ipairs(center.requires) do
-                        if requirement == owned_voucher_key and not seen_upgrades[center_key] then
+                        if requirement == owned_voucher_key and not seen_upgrades[center_key] and G.P_CENTERS[center_key].unlocked then
                             seen_upgrades[center_key] = true
                             if not in_shop[center_key] and not (reserved_upgrades and reserved_upgrades[center_key]) then
                                 available_upgrades[#available_upgrades + 1] = center_key
@@ -47,7 +47,7 @@ SMODS.Tag {
         y = 0
     },
     min_ante = 2,
-    discovered = true,
+    discovered = false,
     atlas = 'tags',
     loc_vars = function(self, info_queue, tag)
         return {vars = {tag.config.dollars_per_tarot, tag.config.dollars_per_tarot * (G.GAME.consumeable_usage_total and G.GAME.consumeable_usage_total.tarot or 0)}}
@@ -77,7 +77,7 @@ SMODS.Tag {
         y = 0
     },
     min_ante = 2,
-    discovered = true,
+    discovered = false,
     atlas = 'tags',
     loc_vars = function(self, info_queue, tag)
         return {vars = {tag.config.dollars_per_planet, tag.config.dollars_per_planet * (G.GAME.consumeable_usage_total and G.GAME.consumeable_usage_total.planet or 0)}}
@@ -106,7 +106,7 @@ SMODS.Tag {
         y = 0
     },
     min_ante = 2,
-    discovered = true,
+    discovered = false,
     atlas = 'tags',
     loc_vars = function(self, info_queue, tag)
         local key = tag.ability.wheels and "tag_cracker_wheel_set" or "tag_cracker_wheel"
@@ -157,7 +157,7 @@ SMODS.Tag {
         y = 0
     },
     min_ante = 2,
-    discovered = true,
+    discovered = false,
     atlas = 'tags',
     in_pool = function(self, args)
         return #get_available_voucher_upgrades() > 0
@@ -165,35 +165,35 @@ SMODS.Tag {
     loc_vars = function(self, info_queue, tag)
         return {vars = {}}
     end,
-apply = function(self, tag, context)
-    if context.type == 'new_blind_choice' then
-        local available = get_available_voucher_upgrades()
-        if #available > 0 then
-            local chosen_key = pseudorandom_element(available, pseudoseed('cracker_gift_tag'))
-            tag:yep('+', G.C.SECONDARY_SET.Voucher, function()
-                G.E_MANAGER:add_event(Event({func = function()
-                    local voucher_card = create_card('Voucher', G.hand, nil, nil, nil, nil, chosen_key, 'cracker_gift_tag')
-                    voucher_card.cost = 0
-                    local prev_state = G.STATE
-                    delay(0.2)
-                    G.STATE = prev_state
-                    G.FUNCS.use_card({ config = { ref_table = voucher_card } })
-                    delay(0.6)
+    apply = function(self, tag, context)
+        if context.type == 'new_blind_choice' then
+            local available = get_available_voucher_upgrades()
+            if #available > 0 then
+                local chosen_key = pseudorandom_element(available, pseudoseed('cracker_gift_tag'))
+                tag:yep('+', G.C.SECONDARY_SET.Voucher, function()
+                    G.E_MANAGER:add_event(Event({func = function()
+                        local voucher_card = create_card('Voucher', G.hand, nil, nil, nil, nil, chosen_key, 'cracker_gift_tag')
+                        voucher_card.cost = 0
+                        local prev_state = G.STATE
+                        delay(0.2)
+                        G.STATE = prev_state
+                        G.FUNCS.use_card({ config = { ref_table = voucher_card } })
+                        delay(0.6)
+                        return true
+                    end}))
+                    G.E_MANAGER:add_event(Event({func = function()
+                        for i = 1, #G.GAME.tags do
+                            if G.GAME.tags[i]:apply_to_run({type = 'new_blind_choice'}) then break end
+                        end
+                        return true
+                    end}))
                     return true
-                end}))
-                G.E_MANAGER:add_event(Event({func = function()
-                    for i = 1, #G.GAME.tags do
-                        if G.GAME.tags[i]:apply_to_run({type = 'new_blind_choice'}) then break end
-                    end
-                    return true
-                end}))
+                end)
+                tag.triggered = true
                 return true
-            end)
-            tag.triggered = true
-            return true
+            end
         end
     end
-end
 }
 
 SMODS.Tag {
@@ -206,7 +206,7 @@ SMODS.Tag {
         y = 0
     },
     min_ante = 1,
-    discovered = true,
+    discovered = false,
     atlas = 'tags',
     loc_vars = function(self, info_queue, tag)
         return {vars = {tag.config.money}}

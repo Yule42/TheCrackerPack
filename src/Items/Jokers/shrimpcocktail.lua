@@ -18,7 +18,7 @@ SMODS.Joker{ --Shrimp Cocktail
     eternal_compat = false,
     perishable_compat = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
     pools = {
         Food = true,

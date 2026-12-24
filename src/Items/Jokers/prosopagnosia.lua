@@ -19,7 +19,7 @@ SMODS.Joker{ --Prosopagnosia
     eternal_compat = true,
     perishable_compat = false,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
     
 

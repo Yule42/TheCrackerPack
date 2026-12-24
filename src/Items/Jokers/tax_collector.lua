@@ -14,7 +14,7 @@ SMODS.Joker{ -- Tax Collector
     eternal_compat = true,
     perishable_compat = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
     order = 41,
     attributes = { 'mult' },

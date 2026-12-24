@@ -18,7 +18,7 @@ SMODS.Joker{ --Bomb Joker
     perishable_compat = false,
     no_collection = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
     yes_pool_flag = 'bomb_enabled',
     loc_vars = function(self, info_queue, card)

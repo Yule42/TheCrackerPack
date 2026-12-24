@@ -144,6 +144,13 @@ SMODS.Challenge{
             {id = 'no_interest'},
         }
     },
+    restrictions = {
+        banned_cards = {
+            {id = 'j_to_the_moon'},
+            {id = 'v_seed_money'},
+            {id = 'v_money_tree'},
+        }
+    },
     deck = {
         type = 'Challenge Deck',
         cards = {

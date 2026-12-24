@@ -6,7 +6,7 @@ SMODS.Back{ -- Golden Deck
         y = 0,
     },
     atlas = 'Backs',
-    discovered = true,
+    discovered = false,
     config = {
     },
     
@@ -111,11 +111,11 @@ SMODS.Back{ -- Rebate Deck
         active = true
     },
     atlas = 'Backs',
-    discovered = true,
+    discovered = false,
     
     loc_vars = function(self, info_queue, center)
         key = "b_cracker_rebate"
-        if not G.GAME.selected_back.effect.config.requirement then -- figure out a way to make this work while still playing the deck
+        if not G.GAME.selected_back or not G.GAME.selected_back.effect or not G.GAME.selected_back.effect.config.requirement then -- figure out a way to make this work while still playing the deck
             key = key.."_collection"
         end
         return {vars = {G.GAME.selected_back.name == 'b_cracker_rebate' and G.GAME.selected_back.effect.config.requirement or self.config.requirement, G.GAME.selected_back.name == 'b_cracker_rebate' and G.GAME.selected_back.effect.config.current_amount or self.config.current_amount}, key = key}
@@ -158,7 +158,7 @@ SMODS.Back{ -- Blitz Deck
         y = 0,
     },
     atlas = 'Backs',
-    discovered = true,
+    discovered = false,
     config = { vouchers = { 'v_overstock_norm', 'v_overstock_plus', 'v_reroll_surplus', 'v_reroll_glut' } },
     loc_vars = function(self, info_queue, center)
         return {vars = { localize { type = 'name_text', key = self.config.vouchers[2], set = 'Voucher' }, localize { type = 'name_text', key = self.config.vouchers[4], set = 'Voucher' } } }
@@ -210,7 +210,7 @@ SMODS.Back{ -- Catalog Deck
         y = 0,
     },
     atlas = 'Backs',
-    discovered = true,
+    discovered = false,
     config = { vouchers = { 'v_overstock_norm' } },
     loc_vars = function(self, info_queue, center)
         return {vars = { localize { type = 'name_text', key = self.config.vouchers[1], set = 'Voucher' } } }
@@ -231,7 +231,7 @@ SMODS.Back{ -- Patchwork Deck
         y = 0,
     },
     atlas = 'Backs',
-    discovered = true,
+    discovered = false,
     
     loc_vars = function(self, info_queue, center)
         return {vars = {}}

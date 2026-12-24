@@ -1,3 +1,18 @@
+## v0.1.1.6
+### Additions
+#### Jokers
+- Mathematician (Common): *This Joker gains +4 Chips when a [rank is scored], numbered rank changes at end of round*
+- Critic (Common): *This Joker gains +8 Chips at end of round for each held Food Joker*
+- Investor (Common): *Go -$5 in debt for each round this Joker is held, destroyed if in debt for 3 consecutive rounds*
+- Hunter (Uncommon): *X2.5 Mult if poker hand contains the same rank as a card destroyed this run*
+- Opposites Attract (Common): *Each played King and 2 gives +8 Chips and +5 Mult when scored*
+### Changes
+#### Challenges
+- Mail Call now bans objects that rely on Interest
+### Fixes
+- Fixed Rebate Deck crashing sometimes with other mods
+- Fixed Loan Tag crashing sometimes with other mods
+
 ## v0.1.1.5
 ### Fixes
 - Fixed the localization crashing

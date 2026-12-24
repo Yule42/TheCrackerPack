@@ -16,7 +16,7 @@ SMODS.Joker{ -- Painter
     eternal_compat = true,
     perishable_compat = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
     order = 44,
     attributes = { 'mult', 'hand_size' },

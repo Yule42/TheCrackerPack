@@ -15,7 +15,7 @@ SMODS.Joker{ -- Circuit Board
     eternal_compat = true,
     perishable_compat = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
     order = 24,
     attributes = { 'copying', 'position' },

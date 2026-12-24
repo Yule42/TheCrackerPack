@@ -18,7 +18,7 @@ SMODS.Joker{ --Postman
     eternal_compat = true,
     perishable_compat = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
     in_pool = function(self, args)
         for k, v in pairs(G.playing_cards) do

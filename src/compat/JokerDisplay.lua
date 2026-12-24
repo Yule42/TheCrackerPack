@@ -666,16 +666,100 @@ JokerDisplay.Definitions.j_cracker_nigiri = {
 JokerDisplay.Definitions.j_cracker_mathematician = {
     text = {
         { text = "+" },
-        { ref_table = "card.joker_display_values", ref_value = "chips", retrigger_type = "mult" }
+        { ref_table = "card.ability.extra", ref_value = "chips", retrigger_type = "mult" }
     },
-    extra = {
+    text_config = { colour = G.C.CHIPS },
+    reminder_text = {
+        { text = "(" },
+        { ref_table = "card.joker_display_values", ref_value = "rank" },
+        { text = ")" },
+    },
+    reminder_text_config = { scale = 0.35 },
+    calc_function = function(card)
+        card.joker_display_values.rank = localize((G.GAME.current_round.cracker_math_card or {}).rank or '10', 'ranks')
+    end
+}
+
+JokerDisplay.Definitions.j_cracker_critic = {
+    text = {
+        { text = "+" },
+        { ref_table = "card.ability.extra", ref_value = "chips", retrigger_type = "mult" }
+    },
+    text_config = { colour = G.C.CHIPS },
+}
+
+JokerDisplay.Definitions.j_cracker_investor = {
+    text = {
+        { text = "-$" },
+        { ref_table = "card.ability.extra", ref_value = "debt" }
+    },
+    text_config = { colour = G.C.RED },
+    reminder_text = {
+        { text = "(" },
+        { ref_table = "card.ability.extra", ref_value = "rounds" },
+        { text = "/" },
+        { ref_table = "card.ability.extra", ref_value = "rounds_max" },
+        { text = ")" },
+    },
+    reminder_text_config = { scale = 0.35 },
+}
+
+JokerDisplay.Definitions.j_cracker_hunter = {
+    text = {
         {
-            { text = "(" },
-            { ref_table = "card.joker_display_values", ref_value = "rank" },
-            { text = ")" },
+            border_nodes = {
+                { text = "X" },
+                { ref_table = "card.joker_display_values", ref_value = "x_mult", retrigger_type = "exp" }
+            }
         }
     },
     calc_function = function(card)
-        card.joker_display_values.rank = localize((G.GAME.current_round.cracker_math_card or {}).rank or '10', 'ranks')
+        local found = false
+        if G.play then
+            local text, _, scoring_hand = JokerDisplay.evaluate_hand()
+            for _, destroyed_card in ipairs(G.cracker_destroyed_cards.cards) do
+                for _, scoring_card in ipairs(scoring_hand) do
+                    if SMODS.Ranks[scoring_card.base.value].key == SMODS.Ranks[destroyed_card.base.value].key then
+                        found = true
+                        break
+                    end
+                end
+
+                if found then break end
+            end
+        end
+        card.joker_display_values.x_mult = found and card.ability.extra.x_mult or 1
+    end
+}
+
+JokerDisplay.Definitions.j_cracker_opposites_attract = {
+    text = {
+        { text = "+",                              colour = G.C.CHIPS },
+        { ref_table = "card.joker_display_values", ref_value = "chips", colour = G.C.CHIPS, retrigger_type = "mult" },
+        { text = " +",                             colour = G.C.MULT },
+        { ref_table = "card.joker_display_values", ref_value = "mult",  colour = G.C.MULT,  retrigger_type = "mult" }
+    },
+     reminder_text = {
+        { text = "(" },
+        { ref_table = "card.joker_display_values", ref_value = "localized_text_king",  colour = G.C.ORANGE },
+        { text = ", " },
+        { text = "2", colour = G.C.ORANGE },
+        { text = ")" },
+    },
+    calc_function = function(card)
+        local chips, mult = 0, 0
+        local text, _, scoring_hand = JokerDisplay.evaluate_hand()
+        if text ~= 'Unknown' then
+            for _, scoring_card in pairs(scoring_hand) do
+                if scoring_card:get_id() and (scoring_card:get_id() == 13 or scoring_card:get_id() == 2) then
+                    local retriggers = JokerDisplay.calculate_card_triggers(scoring_card, scoring_hand)
+                    chips = chips + card.ability.extra.chips * retriggers
+                    mult = mult + card.ability.extra.mult * retriggers
+                end
+            end
+        end
+        card.joker_display_values.chips = chips
+        card.joker_display_values.mult = mult
+        card.joker_display_values.localized_text_king = localize("King", "ranks")
     end
 }
