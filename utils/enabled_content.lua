@@ -10,6 +10,7 @@ Cracker.jokers = {
     "hunter",
     "northstar",
     "freezer",
+    "opposites_attract",
     "spider",
     "painter",
     "sundae",
