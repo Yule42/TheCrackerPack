@@ -7,9 +7,11 @@
 - Hunter (Uncommon): *X2.5 Mult if poker hand contains the same rank as a card destroyed this run*
 - Opposites Attract (Common): *Each played King and 2 gives +8 Chips and +5 Mult when scored*
 ### Changes
+- Everything is now undiscovered by default
 #### Challenges
 - Mail Call now bans objects that rely on Interest
 ### Fixes
+- Fixed Erratic Deck Voucher not showing the correct description in the Collection
 - Fixed Rebate Deck crashing sometimes with other mods
 - Fixed Loan Tag crashing sometimes with other mods
 
