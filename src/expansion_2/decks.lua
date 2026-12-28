@@ -6,7 +6,7 @@ SMODS.Back{ -- Golden Deck
         y = 0,
     },
     atlas = 'Backs',
-    discovered = false,
+    discovered = true,
     config = {
     },
     
@@ -111,7 +111,7 @@ SMODS.Back{ -- Rebate Deck
         active = true
     },
     atlas = 'Backs',
-    discovered = false,
+    discovered = true,
     
     loc_vars = function(self, info_queue, center)
         key = "b_cracker_rebate"
@@ -158,7 +158,7 @@ SMODS.Back{ -- Blitz Deck
         y = 0,
     },
     atlas = 'Backs',
-    discovered = false,
+    discovered = true,
     config = { vouchers = { 'v_overstock_norm', 'v_overstock_plus', 'v_reroll_surplus', 'v_reroll_glut' } },
     loc_vars = function(self, info_queue, center)
         return {vars = { localize { type = 'name_text', key = self.config.vouchers[2], set = 'Voucher' }, localize { type = 'name_text', key = self.config.vouchers[4], set = 'Voucher' } } }
@@ -210,7 +210,7 @@ SMODS.Back{ -- Catalog Deck
         y = 0,
     },
     atlas = 'Backs',
-    discovered = false,
+    discovered = true,
     config = { vouchers = { 'v_overstock_norm' } },
     loc_vars = function(self, info_queue, center)
         return {vars = { localize { type = 'name_text', key = self.config.vouchers[1], set = 'Voucher' } } }
@@ -231,7 +231,7 @@ SMODS.Back{ -- Patchwork Deck
         y = 0,
     },
     atlas = 'Backs',
-    discovered = false,
+    discovered = true,
     
     loc_vars = function(self, info_queue, center)
         return {vars = {}}
