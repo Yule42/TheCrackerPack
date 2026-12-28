@@ -16,7 +16,8 @@ SMODS.Joker{ --Goodie Bag
     eternal_compat = true,
     perishable_compat = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
+    pixel_size = { w = 50, h = 61 },
     atlas = 'Jokers',
 
     loc_vars = function(self, info_queue, card)

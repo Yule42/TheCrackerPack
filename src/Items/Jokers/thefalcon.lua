@@ -31,12 +31,14 @@ SMODS.Joker{ --The Falcon
     end,
     
     update = function(self, card, dt)
-        if card.ability.extra.delay >= 1 / card.ability.extra.FPS then
-            card.ability.extra.x_pos = (card.ability.extra.x_pos + 1) % 20 -- 20 is the number of frames
-            card.children.center:set_sprite_pos({x=card.ability.extra.x_pos,y=0})
-            card.ability.extra.delay = 0
+        if card.config.center.discovered then
+            if card.ability.extra.delay >= 1 / card.ability.extra.FPS then
+                card.ability.extra.x_pos = (card.ability.extra.x_pos + 1) % 20 -- 20 is the number of frames
+                card.children.center:set_sprite_pos({x=card.ability.extra.x_pos,y=0})
+                card.ability.extra.delay = 0
+            end
+            card.ability.extra.delay = card.ability.extra.delay + love.timer.getDelta() -- dt kept returning 0
         end
-        card.ability.extra.delay = card.ability.extra.delay + love.timer.getDelta() -- dt kept returning 0
     end,
     
     calculate = function(self, card, context)

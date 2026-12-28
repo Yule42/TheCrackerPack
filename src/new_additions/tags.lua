@@ -114,12 +114,11 @@ SMODS.Tag {
     end,
     set_ability = function(self, tag)
         if not tag.ability.blind_type then tag.ability.blind_type = 'Small' end
-        if G.cracker_wheel_choices then
-            tag.ability.wheels = G.cracker_wheel_choices
-        elseif tag.ability.blind_type then
-            if G.GAME.Cracker.wheel_choices and G.GAME.Cracker.wheel_choices[G.GAME.round_resets.ante] and G.GAME.Cracker.wheel_choices[G.GAME.round_resets.ante][tag.ability.blind_type] then
-                tag.ability.wheels = G.GAME.Cracker.wheel_choices[G.GAME.round_resets.ante][tag.ability.blind_type]
-            end
+        if G.GAME.Cracker.wheel_choices and G.GAME.Cracker.wheel_choices[G.GAME.round_resets.ante] and G.GAME.Cracker.wheel_choices[G.GAME.round_resets.ante][tag.ability.blind_type] then
+            tag.ability.wheels = G.GAME.Cracker.wheel_choices[G.GAME.round_resets.ante][tag.ability.blind_type]
+        else
+            local edition = pseudorandom_element(G.GAME.Cracker.wheel_options, pseudoseed('cracker_wheel_tag'))
+            tag.ability.wheels = edition
         end
     end,
     apply = function(self, tag, context)
