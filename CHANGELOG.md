@@ -1,3 +1,9 @@
+## v0.1.1.7
+### Fixes
+- Decks can now be selected without Vanilla Run Select or Unlock All
+- The Falcon no longer displays strangely before being discovered
+- Stickers now fit properly on Goodie Bag
+
 ## v0.1.1.6
 ### Additions
 #### Jokers
